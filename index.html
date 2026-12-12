@@ -599,7 +599,7 @@
             sendBtn.disabled = true;
             showTyping();
 
-            fetch('http://localhost:3000/api/chat', {
+            fetch('https://refactored-potato-97j7r4p7r9rq3p654-3000.app.github.dev/api/chat', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ message: text })
